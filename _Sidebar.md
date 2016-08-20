@@ -2,3 +2,4 @@
     * [[ Motivation|Motivation]]
     * [[Getting started|Getting-started]]
     * [[Annotations|Annotation-overview]]
+    * [[Asynchronous methods|Asynchronous-methods]]
