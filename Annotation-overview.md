@@ -1,8 +1,8 @@
 This page gives a quick overview of annoations that are handled by the framework. These annotations reside in the package `de.skuzzle.inject.asyc.annotation`
 
 * Asynchronous methods
-    * @Async - (Mandatory) Marks a method to be intercepted and executed asynchronously.
-    * @Executor - Specifies the executor to use for calling the method asynchronously.
+    * [[@Async|Asynchronous-methods]] - (Mandatory) Marks a method to be intercepted and executed asynchronously.
+    * [[@Executor|Asynchronous-methods]] - Specifies the executor to use for calling the method asynchronously.
 * Scheduled methods
     * @Scheduled - (Mandatory) Marks a method to be scheduled by the time an instance of its containing class is created.
     * @Scheduler - Specifies the scheduler to use for scheduling the method.
