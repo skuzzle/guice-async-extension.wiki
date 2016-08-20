@@ -1,4 +1,4 @@
-Custom triggers allow to implement individual scheduling strategies which will then be handled by the framework. Writing a custom trigger involves two steps: Creating a trigger-annotation and creating a `TriggerStrategy` implementation to handle the annotation.
+Custom triggers allow to implement individual scheduling strategies which will then be handled by the framework. All existing triggers are implemented this way. Writing a custom trigger involves two steps: Creating a trigger-annotation and creating a `TriggerStrategy` implementation to handle the annotation.
 
 ### Trigger annotations
 Trigger annotations provide meta information of how a method which is annotated with `@Scheduled` is actually scheduled. The first step is to create such a custom trigger annotation:
