@@ -5,5 +5,8 @@
     * [[Asynchronous methods|Asynchronous-methods]]
         * [[Choosing the Executor|Choosing-the-ExecutorService]]
     * [[Scheduled methods|Scheduled-methods]]
+        * Injected parameters
+        * Error handling
+        * Scopes and context
 * Extension
     * [[Custom triggers|Custom-triggers]]
