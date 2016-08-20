@@ -4,7 +4,7 @@ This page gives a quick overview of annoations that are handled by the framework
     * [[@Async|Asynchronous-methods]] - (Mandatory) Marks a method to be intercepted and executed asynchronously.
     * [[@Executor|Asynchronous-methods]] - Specifies the executor to use for calling the method asynchronously.
 * Scheduled methods
-    * @Scheduled - (Mandatory) Marks a method to be scheduled by the time an instance of its containing class is created.
+    * [[@Scheduled|Scheduled-methods]] - (Mandatory) Marks a method to be scheduled by the time an instance of its containing class is created.
     * @Scheduler - Specifies the scheduler to use for scheduling the method.
     * @OnError - Allows to specify an `ExceptionHandler` which will be called each time the scheduled method raises an exception.
     * Triggers (Mandatory)
