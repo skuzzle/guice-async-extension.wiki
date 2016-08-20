@@ -1,0 +1,19 @@
+This guice extension is driven by Annotation based configuration of scheduling plans and behavior. In order to hook this extension into your guice environment all you need to do is to enable it for a `Binder` or install it as a module:
+
+```java
+public class MyModule extends AbstractModule {
+
+    @Override
+    public void configure() {
+        GuiceAsync.enableFor(binder());
+    }
+}
+```
+
+The second possibility is to obtain a `Module` which can directly be passed when creating your `Injector` instance:
+
+```java
+    Injector injector = Guice.createInjector(yourModule1, yourModule2, GuiceAsync.createModule());
+```
+
+After enabling the extension, you can use the annoations to define scheduled and asynchronous methods.
