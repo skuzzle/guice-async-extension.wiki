@@ -1,0 +1,1 @@
+Welcome to the guice-async-extension wiki! This library is an extension for Google's [guice](https://github.com/google/guice) and allows to automatically schedule methods according to meta information provided by annotations
