@@ -9,6 +9,9 @@ public void doParallel() {
 
 When you call `doParallel` on an instance created by the `Injector`, your call will be intercepted and return immediately. The execution of the method is delegated to a Thread using Java's `ExecutorService`. Interception is subject to all limitations listed [here](https://github.com/google/guice/wiki/AOP#limitations).
 
+### Parameters
+Asynchronous methods can have parameters that need to be passed by the caller. Please note that all parameters passed must be thread safe. This does also count for fields of the surrounding class that are being used within the asynchronous method.
+
 ### Returning values
 Asynchronous methods can return values by wrapping them in a `Future` object.
 
