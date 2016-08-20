@@ -10,10 +10,10 @@ public class MyModule extends AbstractModule {
 }
 ```
 
-The second possibility is to obtain a `Module` which can directly be passed when creating your `Injector` instance:
+The second possibility is to obtain a `Module` which can directly be passed to guice when creating your `Injector` instance:
 
 ```java
     Injector injector = Guice.createInjector(yourModule1, yourModule2, GuiceAsync.createModule());
 ```
 
-After enabling the extension, you can use the annoations to define scheduled and asynchronous methods.
+After enabling the extension, you can use the annotations to define scheduled and asynchronous methods.
