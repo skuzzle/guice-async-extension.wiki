@@ -9,6 +9,6 @@
         * [[Injected parameters|Injected-Parameters]]
         * [[Error handling|Error-handling]]
         * [[Scopes and context|Scopes-and-context]]
-        * Cancellation
+        * [[Cancellation|Cancellation]]
 * Extension
     * [[Custom triggers|Custom-triggers]]
