@@ -8,7 +8,7 @@
         * [[Choosing the scheduler|Choosing-the-scheduler]]
         * [[Injected parameters|Injected-Parameters]]
         * [[Error handling|Error-handling]]
-        * Scopes and context
+        * [[Scopes and context|Scopes-and-context]]
         * Cancellation
 * Extension
     * [[Custom triggers|Custom-triggers]]
