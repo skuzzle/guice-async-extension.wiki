@@ -26,7 +26,7 @@ public class CustomTriggerStrategy implements TriggerStrategy {
     }
 
     @Override
-    ScheduledContext schedule(Method method, Object self,
+    public ScheduledContext schedule(Method method, Object self,
             ScheduledExecutorService executor,
             ExceptionHandler handler) {
 
