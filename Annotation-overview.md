@@ -12,6 +12,6 @@ This page gives a quick overview of annoations that are handled by the framework
         * @SimpleTrigger - Allows to specify simple scheduling in terms of the scheduling API provided by an `ScheduledExecutorService`.
         * @DelayedTrigger - Specifies to execute the method only once after a certain delay.
         * (@Trigger) - Meta annotation to define custom trigger strategies.
-    * Scopes
+    * [[Scopes|Scopes-and-context]]
         * @ScheduledScope - Allows to bind classes to being instantiated again for every `@Scheduled` method.
         * @ExecutionScope - Pertains to a single scheduled method execution.
