@@ -6,7 +6,7 @@ This page gives a quick overview of annoations that are handled by the framework
 * Scheduled methods
     * [[@Scheduled|Scheduled-methods]] - (Mandatory) Marks a method to be scheduled by the time an instance of its containing class is created.
     * @Scheduler - Specifies the scheduler to use for scheduling the method.
-    * @OnError - Allows to specify an `ExceptionHandler` which will be called each time the scheduled method raises an exception.
+    * [[@OnError|Error-handling]] - Allows to specify an `ExceptionHandler` which will be called each time the scheduled method raises an exception.
     * [[Triggers (Mandatory)|Scheduled-methods]]
         * @CronTrigger - Allows to specify a cron pattern for defining scheduling behavior.
         * @SimpleTrigger - Allows to specify simple scheduling in terms of the scheduling API provided by an `ScheduledExecutorService`.
