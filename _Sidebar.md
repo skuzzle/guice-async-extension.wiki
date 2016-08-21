@@ -8,5 +8,6 @@
         * Injected parameters
         * Error handling
         * Scopes and context
+        * Cancellation
 * Extension
     * [[Custom triggers|Custom-triggers]]
