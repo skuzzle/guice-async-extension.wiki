@@ -6,7 +6,7 @@
         * [[Choosing the Executor|Choosing-the-ExecutorService]]
     * [[Scheduled methods|Scheduled-methods]]
         * Injected parameters
-        * Error handling
+        * [[rror handling|Error-handling]]
         * Scopes and context
         * Cancellation
 * Extension
