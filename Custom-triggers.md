@@ -41,6 +41,6 @@ In order for the framework to find this implementation it must be registered as 
 You can use field- or method-injection to inject any dependencies into your strategy implementation (Constructor injection is not possible as the strategy is instantiated by the Java `ServiceLoader`. 
 
 ### Implementation helpers
-Your strategy must return an instance of `ScheduledContext`. You can obtain one by injecting the `ContextFactory` into your strategy implemantation. 
+Your strategy must return an instance of `ScheduledContext`. You can obtain one by injecting the `ContextFactory` into your strategy implementation. 
 
-In order to support injection of method parameters, you may use the class `InjectedMethodInvocation`. You can create a `Runnable` instance which takes care of managing the _context_, calling the actual method and handling exceptions using `RunnableBuilder.createRunnableStack`. If your context should support cancellation you should have a look at `RunnableBuilder.createLockedRunnableStack`.
+In order to support injection of method parameters, you may use the class `InjectedMethodInvocation`. You can create a `Runnable` instance which takes care of managing the [[context|Scopes-and-context]], calling the actual method and [[handling exceptions|Error-handling]] using `RunnableBuilder.createRunnableStack`. If your context should support cancellation you should have a look at `RunnableBuilder.createLockedRunnableStack`.
