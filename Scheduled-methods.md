@@ -17,7 +17,7 @@ Otherwise you will run into memory leaks because the scheduler will keep a refer
 (There might be an exception to this, see [[Cancellation|Cancellation]])
 
 ## Triggers
-As seen above scheduling a method requires a _trigger_ which defines the scheduling behavior. While you can [[write your own||Custom-triggers]] trigger strategies the framework comes with three default implementations.
+As seen above scheduling a method requires a _trigger_ which defines the scheduling behavior. While you can [[write your own|Custom-triggers]] trigger strategies the framework comes with three default implementations.
 
 ### SimpleTrigger
 This trigger schedules methods in terms of the scheduling API provided by Java's `ScheduledExecutorService`. For example:
