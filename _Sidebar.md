@@ -5,6 +5,7 @@
     * [[Asynchronous methods|Asynchronous-methods]]
         * [[Choosing the Executor|Choosing-the-ExecutorService]]
     * [[Scheduled methods|Scheduled-methods]]
+        * [[Choosing the scheduler|Choosing-the-scheduler]]
         * Injected parameters
         * [[Error handling|Error-handling]]
         * Scopes and context
