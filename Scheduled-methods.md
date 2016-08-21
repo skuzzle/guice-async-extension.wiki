@@ -8,7 +8,7 @@ public void scheduleMethod() {
 }
 ```
 
-A method is scheduled according to its trigger annotation by the time an object of its containing type is constructed by the `Injector`. If the annotation is placed on a static method, it is scheduled by the time its type is encountered by the Injector.
+A method is scheduled according to its trigger annotation by the time an object of its containing type is constructed by the `Injector`. If the annotation is placed on a `static` method, it is scheduled by the time its type is encountered by the Injector.
 
 In contrast to asynchronous methods, scheduled methods can be `final` or `private` because scheduling does not involve AOP techniques for interception.
 
