@@ -14,7 +14,7 @@ In contrast to asynchronous methods, scheduled methods can be `final` or `privat
 
 *WARNING:* You should only ever schedule methods from within Singleton scoped objects. 
 Otherwise you will run into memory leaks because the scheduler will keep a reference to the instance on which the scheduled method is to be called.
-(There might be an exception to this, see [[Cancellation|Cancellation]]
+(There might be an exception to this, see [[Cancellation|Cancellation]])
 
 ## Triggers
 As seen above scheduling a method requires a _trigger_ which defines the scheduling behavior. While you can [[write your own||Custom-triggers]] trigger strategies the framework comes with three default implementations.
