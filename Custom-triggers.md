@@ -21,7 +21,7 @@ For every trigger annotation there exists an implementation of `TriggerStrategy`
 public class CustomTriggerStrategy implements TriggerStrategy {
 
     @Override
-    public class<CustomTrigger> getTriggerType() {
+    public Class<CustomTrigger> getTriggerType() {
         return CustomTrigger.class;
     }
 
