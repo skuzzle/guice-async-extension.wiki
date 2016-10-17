@@ -1,4 +1,4 @@
-When scheduled a scheduled method throws an exception it will be handed to the default `ExceptionHandler`. The default implemenation simply logs the stack trace with some additional information about the scheduled method.
+When a scheduled method throws an exception it will be handed to the default `ExceptionHandler`. The default implemenation simply logs the stack trace with some additional information about the scheduled method.
 
 You can specify a custom `ExceptionHanlder` on a scheduled method using `@OnError`:
 
