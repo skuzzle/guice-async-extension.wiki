@@ -24,3 +24,12 @@ public Future<Integer> compute(int n) {
 ```
 
 `Futures.delegate` creates a dummy Future which will be replaced with the actual Future object by the interceptor.
+
+Since version 1.1.0 it is also possible to return a `CompletableFuture`:
+```java
+@Async
+public CompletableFuture<Integer> compute(int n) {
+    final int result = doActualCompute();
+    return Futures.delegateCompletable(result);
+}
+```
