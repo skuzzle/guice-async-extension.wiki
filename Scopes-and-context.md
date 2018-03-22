@@ -9,12 +9,12 @@ Instead of refering to the static accessors you should prefer to inject the scop
 ```java
 @Scheduled
 @SimpleTrigger(2000)
-public void scheduledMethod(ScheduledScope scheduledScope, ExecutionScope execution) {
+public void scheduledMethod(ScheduledContext scheduledContext, ExecutionContext execution) {
 
 }
 ```
 
-Both scopes are bound as [scoped proxy](https://github.com/skuzzle/guice-scoped-proxy-extension) thus allowing you to inject them directly into singleton scoped types. However, calling any methods on the injected object require an execution to be active for the current thread.
+Both contexts are bound as [scoped proxy](https://github.com/skuzzle/guice-scoped-proxy-extension) thus allowing you to inject them directly into singleton scoped types. However, calling any methods on the injected object require an execution to be active for the current thread.
 
 ### Scopes
 Both contexts maintain a map of objects which is used to build custom scopes for storing instances. If you bind a type in `ExecutionScope` it pertains for a single execution and will be recreated each time the method is invoked. If you bind a type in `ScheduledScope` it pertains for every execution of one scheduled method.
