@@ -17,3 +17,14 @@ The second possibility is to obtain a `Module` which can directly be passed to g
 ```
 
 After enabling the extension, you can use the annotations to define scheduled and asynchronous methods.
+
+## Clean up
+Since version 1.2.0 the framework offers a way for properly shutting down the internally used thread pools. If your application has a defined exit point it is encouraged to shut down the threads to allow for a clean exit.
+
+```java
+@Inject
+private GuiceAsyncService guiceAsyncService;
+
+// ...
+guiceAsyncService.shutdown(1000, TimeUnit.MILLISECONDS);
+```
