@@ -10,5 +10,6 @@
         * [[Error handling|Error-handling]]
         * [[Scopes and context|Scopes-and-context]]
         * [[Cancellation|Cancellation]]
+        * [[Manual scheduling|Manual-Scheduling]]
 * Extension
     * [[Custom triggers|Custom-triggers]]
