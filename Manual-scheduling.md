@@ -14,6 +14,6 @@ ScheduleProperties manualScheduling = ScheduleProperties.defaultProperties().dis
 GuiceAsync.createModuleWithFeatures(ScheduleFeature.withProperties(manualScheduling));
 ```
 
-See the setup page for further information about `GuiceAsync` initialization.
+See the [[Getting started|Getting-started]] page for further information about `GuiceAsync` initialization.
 
 **Warning**: Please beware of manually started scheduled methods in non-singleton beans. In order to have those actually scheduled, you would need to call `SchedulingService.startManualScheduling()` each time that such an instance has been created.
