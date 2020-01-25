@@ -1,4 +1,4 @@
-This page gives a quick overview of annoations that are handled by the framework. These annotations reside in the package `de.skuzzle.inject.asyc.annotation`
+This page gives a quick overview of annoations that are handled by the framework. These annotations reside in the package `de.skuzzle.inject.async.methods.annotation` and `de.skuzzle.inject.async.schedule.annotation`.
 
 * Asynchronous methods
     * [[@Async|Asynchronous-methods]] - (Mandatory) Marks a method to be intercepted and executed asynchronously.
