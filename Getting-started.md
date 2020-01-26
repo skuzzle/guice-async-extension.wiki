@@ -1,7 +1,7 @@
 This guice extension is driven by Annotation based configuration of scheduling plans and behavior. In order to hook this extension into your guice environment all you need to do is to enable it for a `Binder` or install it as a module.
 
 ## Simple set up
-The simple setup hooks the full async framework into your `Injector` instance with sensitive default settings and no way to customize the behavior. That might should do for most users.
+The simple setup hooks the full async framework into your `Injector` instance with sensitive default settings and no way to customize the behavior. That should do it for most users.
 
 ```java
 public class MyModule extends AbstractModule {
